@@ -1,0 +1,29 @@
+# Java
+*.class
+out/
+bin/
+target/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Rust
+/target
+Cargo.lock
+# C / C++ build output
+*.o
+*.obj
+*.exe
+*.elf
+*.hex
+*.bin
+build/
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+# OS
+.DS_Store
+Thumbs.db
