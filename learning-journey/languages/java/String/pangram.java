@@ -24,5 +24,6 @@ public class pangram {
             }
         }
             System.out.println("The string is a pangram");
+            in.close();
     }
 }
