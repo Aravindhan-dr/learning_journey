@@ -1,3 +1,15 @@
+/*java: add anagram checker program
+
+How it works:
+1. Reads two strings (peru1 and peru2) from the user using Scanner.
+2. Converts both strings to lowercase so case differences are ignored.
+3. Checks if both strings have the same length; if not, they cannot be anagrams.
+4. Converts both strings to character arrays (toCharArray()) and sorts them using Arrays.sort().
+5. Compares the sorted arrays with Arrays.equals() — if they match, the strings are anagrams.
+
+Example:
+- "listen" and "silent" -> sorted: ['e','i','l','n','s','t'] and ['e','i','l','n','s','t'] -> anagrams
+- "hello" and "world" -> sorted: ['e','h','l','l','o'] and ['d','l','o','r','w'] -> not anagrams*/
 import java.util.*;
 public class anagram {
     public static void main(String[] args){
